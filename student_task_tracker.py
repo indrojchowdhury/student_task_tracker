@@ -119,7 +119,6 @@ def main():
         elif choice == "4":
             manager.delete_task()
         elif choice == "5":
-            # Save before exiting
             manager.save_to_file()
             print("Exiting program...")
             break
